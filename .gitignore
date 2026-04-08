@@ -1,0 +1,19 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data files (Large binaries)
+*.mat
+*.edf
+data/
+
+# OS files
+.DS_Store
+thumbs.db
+
+# Misc
+.idea/
+.vscode/
